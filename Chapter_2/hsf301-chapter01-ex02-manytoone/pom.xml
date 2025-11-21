@@ -1,0 +1,29 @@
+<!-- pom.xml -->
+<dependencies>
+  <!-- Hibernate 5 (dùng javax.persistence) -->
+  <dependency>
+    <groupId>org.hibernate</groupId>
+    <artifactId>hibernate-core</artifactId>
+    <version>5.6.15.Final</version>
+  </dependency>
+
+  <!-- JPA API (javax.*) -->
+  <dependency>
+    <groupId>javax.persistence</groupId>
+    <artifactId>javax.persistence-api</artifactId>
+    <version>2.2</version>
+  </dependency>
+
+  <!-- SQL Server driver -->
+  <dependency>
+    <groupId>com.microsoft.sqlserver</groupId>
+    <artifactId>mssql-jdbc</artifactId>
+    <version>11.2.3.jre17</version>
+  </dependency>
+</dependencies>
+
+<!-- đảm bảo biên dịch Java 17 -->
+<properties>
+  <maven.compiler.source>17</maven.compiler.source>
+  <maven.compiler.target>17</maven.compiler.target>
+</properties>

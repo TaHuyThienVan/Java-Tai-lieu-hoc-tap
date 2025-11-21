@@ -1,0 +1,2 @@
+root: G:\KI 1 NAM 3\LAPTRINH JAVA\nvm
+path: C:\nvm4w\nodejs
